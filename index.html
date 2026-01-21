@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TRAVEL EXPLORER</title>
+
+<style>
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    min-height: 100vh;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background: url('background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 35px 20px;
+    background: rgba(0,0,0,0.45);
+    backdrop-filter: blur(6px);
+}
+
+header h1 {
+    font-size: 44px;
+    text-shadow: 0 0 10px rgba(0,0,0,0.8);
+}
+
+header p {
+    font-size: 18px;
+    margin: 10px 0 18px;
+    opacity: 0.95;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 14px;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.2);
+    border-radius: 8px;
+}
+
+/* INTRO CONTENT */
+.section-info {
+    text-align: center;
+    padding: 30px;
+    font-size: 18px;
+    background: rgba(0,0,0,0.25);
+    margin: 25px;
+    border-radius: 14px;
+    backdrop-filter: blur(4px);
+}
+
+/* MAIN LAYOUT */
+main {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 30px;
+    padding: 30px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: rgba(0,0,0,0.35);
+    padding: 25px;
+    border-radius: 14px;
+    backdrop-filter: blur(5px);
+}
+
+.sidebar h3 {
+    font-size: 22px;
+    margin-bottom: 14px;
+    text-shadow: 0 0 6px rgba(0,0,0,0.7);
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin-bottom: 16px;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.sidebar li span {
+    font-size: 20px;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+/* CARD */
+.card {
+    background: rgba(0,0,0,0.45);
+    border-radius: 16px;
+    padding: 14px;
+    text-align: center;
+    border: 2px solid rgba(255,255,255,0.18);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 22px rgba(0,0,0,0.6);
+}
+
+.card img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.card h4 {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-top: 4px;
+}
+
+/* FOOTER */
+footer {
+    background: rgba(0,0,0,0.45);
+    text-align: center;
+    padding: 22px;
+    font-size: 20px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>TRAVEL EXPLORER</h1>
+    <p>Discover breathtaking destinations across the globe 🌍</p>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Beaches</a>
+        <a href="#">Mountains</a>
+        <a href="#">Cities</a>
+        <a href="#">Heritage</a>
+    </nav>
+</header>
+
+<div class="section-info">
+    Explore handpicked destinations featuring natural beauty, cultural heritage, 
+    and modern city life. Each place tells a unique story waiting to be experienced.
+</div>
+
+<main>
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h3>Filters</h3>
+        <ul>
+            <li><span>🏖</span><div><strong>Beaches</strong><br>Peaceful shores and tropical vibes</div></li>
+            <li><span>🏔</span><div><strong>Mountains</strong><br>Snow peaks and scenic adventures</div></li>
+            <li><span>🏙</span><div><strong>Cities</strong><br>Fast life, culture and landmarks</div></li>
+            <li><span>🏛</span><div><strong>Heritage</strong><br>Ancient history and timeless architecture</div></li>
+        </ul>
+
+        <h3>Contact</h3>
+        <ul>
+            <li><span>📧</span>travel@explorer.com</li>
+            <li><span>📞</span>+91 98765 43210</li>
+            <li><span>📍</span>India</li>
+        </ul>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="gallery">
+
+        <div class="card">
+            <img src="paris.jpg">
+            <h4>PARIS</h4>
+            <p>The city of love and lights</p>
+        </div>
+
+        <div class="card">
+            <img src="bali.jpg">
+            <h4>BALI</h4>
+            <p>Tropical paradise with serene beaches</p>
+        </div>
+
+        <div class="card">
+            <img src="ladakh.jpg">
+            <h4>LADAKH</h4>
+            <p>Majestic mountains and calm monasteries</p>
+        </div>
+
+        <div class="card">
+            <img src="tokyo.jpg">
+            <h4>TOKYO</h4>
+            <p>Tradition meets future technology</p>
+        </div>
+
+        <div class="card">
+            <img src="london.jpg">
+            <h4>LONDON</h4>
+            <p>Historic charm with modern lifestyle</p>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    © 2026 Nature Gallery — Local JPGs used
+</footer>
+
+</body>
+</html>
